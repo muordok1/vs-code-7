@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+<body>
+    <h1> trabalhando com dados v2.0</h1>
+    <button onclick="inicio()">Clique para começar</button>
+    <selection id="resultado">
+        <p>aqui vai aparecer o resultado...</p>
+        </selection>
+            <script>
+                function inicio () {
+            let nome = window.prompt('qual é seu nome ' )  
+            let res = window.document.getElementById('resultado') 
+            res.ineerHTml = <p> olá, <strong>${nome}</strong>! é um grande prazer conhecer você ! &#x1F596;
+            }
+
+
+</script>
+
+
+</body>
+
+</html>
